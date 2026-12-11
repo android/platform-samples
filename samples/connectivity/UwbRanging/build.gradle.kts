@@ -55,7 +55,7 @@ protobuf {
     // Configures the protoc compiler
     protoc {
         // Automatically download protoc from Maven Central
-        artifact = "com.google.protobuf:protoc:4.36.2"
+        artifact = "com.google.protobuf:protoc:4.37.0"
     }
 
     // Configures the code generation tasks
@@ -86,8 +86,8 @@ dependencies {
     implementation(libs.compose.material.iconsext)
     implementation(libs.kotlin.coroutines.play)
     implementation("com.google.android.gms:play-services-nearby:19.5.1")
-    implementation("com.google.protobuf:protobuf-java:4.36.2")
-    implementation("com.google.protobuf:protobuf-kotlin:4.36.2")
+    implementation("com.google.protobuf:protobuf-java:4.37.0")
+    implementation("com.google.protobuf:protobuf-kotlin:4.37.0")
     implementation("androidx.datastore:datastore:1.3.0")
     implementation(libs.androidx.appcompat)
     implementation(libs.kotlinx.serialization.json)
